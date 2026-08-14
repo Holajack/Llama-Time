@@ -264,6 +264,7 @@ The same word, ἄφωνος, marks both ends. Everything in between is Paul mov
 - **Acts 16:16–18** — the slave girl with a `πνεῦμα πύθωνα` says something entirely **true** about Paul ("These men are servants of the Most High God"). Paul is thoroughly annoyed and casts it out. **True content, wrong source.**
 - **Matt 7:15–23** — wolves are identified by καρποί, fruit. Note 7:22–23: prophecy, exorcism, and δυνάμεις πολλάς are all conceded, and the verdict is still οὐδέποτε ἔγνων ὑμᾶς. **Charismatic power is compatible with condemnation.**
 - **2 Cor 11:13–15** — Satan **μετασχηματίζεται** εἰς ἄγγελον φωτός. μετασχηματίζω means a change of *presented form* without a change of substance — a disguise. Note that **the disguise is upward**: not darkness, but a luminous heavenly messenger; his servants present as διάκονοι **δικαιοσύνης**. Paul calls this οὐ θαῦμα — *no wonder*, i.e. expected. **Any diagnostic that screens only for the obviously sordid will miss it.**
+- **2 Thess 2:9** — the lawless one comes "by the activity of Satan **with all power and false signs and wonders**," `ἐν πάσῃ δυνάμει καὶ σημείοις καὶ τέρασιν ψεύδους`. **That is the same triad — δύναμις, σημεῖα, τέρατα — that Acts 2:22 and Heb 2:4 apply to Christ and the apostles.** Paul knew it and used it deliberately. And v. 10 names the discriminator: those who perish do so "because they refused to love **the truth**." Also **2 Tim 3:5**, "having the appearance of godliness but denying its power" — the counterfeit is *religious*; and **2 Tim 4:2**, whose prescribed defense against last-days deception is "**preach the word**," not "seek greater power."
 - **2 Cor 11:4** — the triad by which a false ministry is detected: **ἄλλον Ἰησοῦν** / **πνεῦμα ἕτερον** / **εὐαγγέλιον ἕτερον**. Paul assumes a real church can receive "a different spirit," and that it is detected by *its attached christology and gospel* — not by its phenomena.
 - **Gal 1:8–9** — the ἀνάθεμα is **doubled**, and the hypothetical explicitly includes **Paul himself** and **an angel from heaven**. Neither apostolic identity nor angelic origin confers immunity. This is the direct answer to "an angel told me" or "the Lord Himself showed me."
 - **Acts 17:11** — the Bereans are called **εὐγενέστεροι**, more noble — and Luke praises them *for auditing an apostle*. **ἀνακρίνω** is a judicial verb (preliminary hearing, cross-examination), and Luke pairs it with **μετὰ πάσης προθυμίας**, eager reception. *For Luke these are one posture, not two in tension.* Any culture that codes Berean behaviour as a "religious spirit" has inverted Luke's own verdict on it.
@@ -422,94 +423,93 @@ They were condemned for four specific things, and the list is instructive:
 
 ---
 
-## 6. Eschatology: where this stream comes from and why it matters
+## 6. The impartation claim and the end-time vocabulary
 
-### 6.1 The lineage
+> **Scope note.** This section covers **only** what TSNL and Daniel Adams have themselves said or published. An earlier draft mapped the wider Latter Rain → NAR → Bethel/IHOPKC movement history in detail. That material has been removed, because **nothing in the evidence establishes that TSNL holds those positions**, and setting out a movement's errors next to a ministry that has not been shown to teach them is guilt by association. What remains below is anchored to TSNL's own words. §6.4 states plainly what was looked for and not found.
 
-Azusa Street (1906) → the Healing Revival / *Voice of Healing* era (1947–58: Branham, Roberts, Allen, Coe) → **the Latter Rain (North Battleford, Saskatchewan, Feb 1948)** → the Charismatic Renewal → the Kansas City Prophets and Vineyard (Bickle, Bob Jones, Paul Cain) → Toronto (1994) and Brownsville (1995) → Bethel Redding and Global Awakening → IHOPKC → the YouTube/TikTok street-healing genre.
+### 6.1 The impartation founding claim — and the 1949 Pentecostal judgment on it
 
-### 6.2 The Latter Rain and the 1949 Assemblies of God condemnation
+**TSNL's own boilerplate**, repeated near-identically across every ministry property, makes an impartation claim the origin of the ministry:
 
-The February 1948 North Battleford camp meeting, in which **spiritual gifts were reportedly imparted through the laying on of hands**, is the modern origin of impartation as a systematic practice.
+> In 2014 he attended the Christ for all Nations (CFAN): The Reinhard Bonnke School of Evangelism, "where Evangelist Reinhard Bonnke laid his hands on Daniel and he received **an impartation that fueled the evangelistic gift that he carries today**." **[S]**
 
-The AG's 23rd General Council (Seattle, September 1949) passed **Resolution No. 7, "The New Order of the Latter Rain."** The operative clause, verbatim:
+This is assessable, because the practice it describes has a documented history and was formally judged — **by Pentecostals**.
+
+The February 1948 camp meeting at North Battleford, Saskatchewan, in which **spiritual gifts were reportedly imparted through the laying on of hands**, is the modern origin of impartation as a systematic practice. The Assemblies of God's 23rd General Council (Seattle, September 1949) passed **Resolution No. 7, "The New Order of the Latter Rain."** The operative clause, verbatim:
 
 > "We disapprove of those extreme teachings and practices, which being unfounded scripturally, serve only to break fellowship of like precious faith and tend to confusion and division among members of the Body of Christ, and be it hereby known that this 23rd General Council disapproves of the so-called 'New Order of the Latter Rain'."
 
-The enumerated points included **the teaching that the Church is built on the foundation of present-day apostles and prophets**, and **the practice of imparting or bestowing spiritual gifts by the laying on of hands and by prophecy** — against which the resolution reaffirmed that gifts are distributed by the Spirit **as He wills**.
+Among the enumerated points: **the practice of imparting or bestowing spiritual gifts by the laying on of hands and by prophecy** — against which the resolution reaffirmed that gifts are distributed by the Spirit **as He wills**.
 
-> ⚠️ Points beyond these two are reliably attested in secondary literature but the AG's exact wording could not be retrieved. Get the original from the Flower Pentecostal Heritage Center or the 15 October 1949 *Pentecostal Evangel* before quoting the numbered list.
+> ⚠️ Points beyond this one and the "present-day apostles and prophets" point are attested in secondary literature, but the AG's exact wording could not be retrieved. Get the original from the Flower Pentecostal Heritage Center or the 15 October 1949 *Pentecostal Evangel* before quoting the numbered list.
 
-**This is the single most useful fact in the whole file.** The AG in 1949 was a body of *convinced Pentecostals* — committed to tongues, healing, and prophecy. Their objection was not to the supernatural. It was to **transferable, human-mediated spiritual power** and to **governing modern apostles**.
+**Why this is the single most useful fact in the file.** The AG in 1949 was a body of *convinced Pentecostals* — committed to tongues, healing, and prophecy. Their objection was not to the supernatural. It was specifically to **transferable, human-mediated spiritual power**.
 
-**The historic critique of this stream is an internal Pentecostal critique, not a cessationist one.**
+**So the historic critique of the practice TSNL's origin story claims is an internal Pentecostal critique, not a cessationist one.** You do not have to leave a continuationist position to raise it.
 
-### 6.3 Manifest Sons of God, Joel's Army, "Forerunners"
+**One important counterweight.** Reinhard Bonnke and CfaN came out of **German classical Pentecostalism** and ran conversion-centred mass crusade evangelism. Bonnke was not an apostolic-network figure and did not teach dominionism. It is entirely possible that what happened in 2014 was an ordinary Pentecostal commissioning prayer, later described in the impartation vocabulary that has since become ambient in this world. **That would be a much smaller problem, and the evidence does not let us rule it out.**
 
-The Latter Rain taught an end-time company of overcomers attaining glorified status *before* Christ's return (Rom 8:19, "the revealing of the sons of God").
+### 6.2 The proof texts, honestly handled
 
-**Romans 8 is the least promising chapter in Scripture for this.** Verse 23 defines what is awaited — "**the redemption of our bodies**," bodily resurrection. It is **future** ("we... groan inwardly as we wait"). It is **universal to all believers** (vv. 14–17), with no two-tier company. And the path is **suffering** (v. 17). It is a chapter about groaning and weakness.
+Because impartation is TSNL's founding claim and "activation" is an advertised product, the texts used to support the practice are worth examining directly.
 
-**"Joel's Army"** misreads Joel 2:1–11, where the army is what God brings *against* His people. And Peter, in **Acts 2:16–21**, says of Joel's outpouring "this is that which was spoken by the prophet Joel" — locating it at Pentecost. Note too that the one NT use of the "latter rain" image, **James 5:7–8**, is an argument for **patience**.
-
-**"Forerunner"** is not generic vocabulary. It is Mike Bickle's / IHOPKC's signature term — Forerunner Church, Forerunner School of Ministry, "forerunner messengers." **TSNL's use of it for a global paid cohort is a strong lexical marker of that eschatological stream**, and pairs directly with the reported "end-time army" self-description and the "end-time hubs" church model.
-
-**Why this doctrine is dangerous, structurally.** Once the end-time plot requires a specially-empowered company:
-
-- membership becomes soteriologically weighted — being inside is where God is working;
-- the leader becomes an **eschatological figure**, not merely a pastor;
-- exit becomes costly in a way leaving a church never should be;
-- **correction becomes structurally impossible from below** — you cannot correct someone whose authority derives from an anointing you do not have.
-
-The 2023–25 IHOPKC collapse is what this looks like fully metabolized. An independent investigation (The Firefly Group, 210+ interviewees, 6,000+ documents) concluded that Bickle — the movement's most credentialed eschatologist, and the man who taught the forerunner framework — sexually abused or exploited at least 17 people including minors, with "deliberate indifference" and repeated cover-ups. **An eschatology of elite anointing produces unaccountable elites.**
-
-### 6.4 The eschatological hinge nobody notices
-
-The standard eschatology text in this stream is Eberle and Trench, *Victorious Eschatology* — and its subtitle is **"A Partial Preterist View."**
-
-Partial preterism holds that Matthew 24 was largely fulfilled in AD 66–70. Held alone it is a respectable position with serious defenders. But bolted to victorious eschatology it does something specific:
-
-> **If Matthew 24 is already fulfilled, then Matt 24:24 — "false christs and false prophets will arise and perform great signs and wonders so as to lead astray, if possible, even the elect" — is a first-century warning with no future referent.**
-
-The result is an eschatology from which the NT's warnings about end-times counterfeit signs have been **structurally removed** — while the movement's entire epistemology rests on signs.
-
-### 6.5 What the New Testament actually pairs with the last days
-
-**2 Thess 2:9** is decisive. Paul says the lawless one comes "by the activity of Satan **with all power and false signs and wonders**" — `ἐν πάσῃ δυνάμει καὶ σημείοις καὶ τέρασιν ψεύδους`. **That is the same triad — δύναμις, σημεῖα, τέρατα — that Acts 2:22 and Heb 2:4 apply to Christ and the apostles.** Paul knew it and used it deliberately.
-
-**Power, signs, and wonders are not by themselves evidence of divine origin.** And v. 10 names the discriminator: those who perish do so "because they refused to love **the truth**."
-
-Also: **2 Thess 2:2–3**, written against people saying the day of the Lord *has come* — an over-realized eschatology, the exact error of an "it's happening now" movement — insisting first comes ἡ ἀποστασία. **2 Tim 3:5**, "having the appearance of godliness but denying its power" — the counterfeit is *religious*. **2 Tim 4:2–4**, whose prescribed defense against last-days deception is **"preach the word,"** not "seek greater power." **2 Pet 3:11**, whose eschatology terminates in **character**.
-
-**But the NT is not declinist either** — Matt 24:14 (the gospel proclaimed to all nations), Matt 13:31–33 (mustard seed and leaven), Matt 16:18, Rom 11:25–26. **The biblical picture is dual-trajectory: both wheat and tares grow.**
-
-> **The precise diagnosis: the problem with victorious eschatology is not that it hopes for revival — every Christian should. It is that it flattens the dual trajectory into a single ascending line, and thereby loses the category of "impressive spiritual phenomenon that is nonetheless not from God."**
->
-> Once that category is gone, the movement has no immune system. Every manifestation must be either God or crude fraud; since crude fraud is rare, everything gets attributed to God. **This is why the critique-as-opposition reflex is not a character flaw of particular leaders — it is what the doctrine requires.**
-
-### 6.6 Impartation: the proof texts, honestly handled
-
-- **Rom 1:11** — "that I may impart (μεταδῶ) to you some spiritual gift." **Verse 12 is Paul's own immediate correction:** "that is, that we may be **mutually** encouraged by each other's faith, both yours and mine." μεταδίδωμι is the ordinary word for *sharing* (clothing, food — Luke 3:11). **No hands are mentioned.**
-- **1 Tim 4:14** — the preposition is **μετά**, "with/accompanying." The hands accompany; the giving is by prophecy. Setting: ordination by a **plurality of elders** of a man already known to them.
-- **2 Tim 1:6** — the preposition is **διά**, "through." *Concede this honestly to the continuationist: Paul does describe his hands as an instrument.* But: a single apostle, a named recipient, a specific office — and the imperative is "**fan into flame**," i.e. stewardship by the recipient's own diligence.
-- **Deut 34:9** — the decisive cross-reference is **Num 27:18**, where God commands the laying on of hands with the words "Take Joshua... **a man in whom is the Spirit**." **Joshua already had the Spirit before Moses touched him.** Hands publicly commissioned what God had already done. This inverts the impartation reading of the very text most cited for it.
-- **Acts 8:14–24** — and here Scripture gives its own critique. **Simon Magus** offered money "that anyone on whom I lay my hands may receive the Holy Spirit." Note precisely what he wanted: not to *have* the Spirit, but to be **a man through whose hands the Spirit is conferred on others**. Peter does not correct his technique; he questions his salvation — "You have neither part nor lot in this matter." **Scripture's first encounter with acquirable, transferable, hands-mediated spiritual power treats it as soul-endangering.**
+- **Rom 1:11** — "that I may impart (μεταδῶ) to you some spiritual gift." **Verse 12 is Paul's own immediate correction:** "that is, that we may be **mutually** encouraged by each other's faith, both yours and mine." μεταδίδωμι is the ordinary word for *sharing* — of clothing and food (Luke 3:11). **No hands are mentioned.**
+- **1 Tim 4:14** — the preposition is **μετά**, "with/accompanying." The hands accompany; the giving is by prophecy. The setting is ordination by a **plurality of elders** of a man already known to them.
+- **2 Tim 1:6** — the preposition is **διά**, "through." *Concede this honestly: Paul does describe his hands as an instrument.* But note the constraints — a single apostle, a named recipient, a specific office — and that the imperative is "**fan into flame**," i.e. stewardship by the recipient's own diligence.
+- **Deut 34:9** — the decisive cross-reference is **Num 27:18**, where God commands the laying on of hands with the words "Take Joshua... **a man in whom is the Spirit**." **Joshua already had the Spirit before Moses touched him.** The hands publicly commissioned what God had already done. This inverts the impartation reading of the very text most often cited for it.
+- **Acts 8:14–24** — Scripture's own critique. **Simon Magus** offered money "that anyone on whom I lay my hands may receive the Holy Spirit." Note precisely what he wanted: not to *have* the Spirit, but to be **a man through whose hands the Spirit is conferred on others**. Peter does not correct his technique; he questions his salvation — "You have neither part nor lot in this matter." **Scripture's first encounter with acquirable, transferable, hands-mediated spiritual power treats it as soul-endangering.**
 
 **Two texts the impartation literature does not cite:**
-- **Heb 6:2** lists laying on of hands among the *elementary* doctrines to move beyond.
+- **Heb 6:2** lists laying on of hands among the *elementary* doctrines to be moved beyond.
 - **1 Tim 5:22** — "**Do not be hasty in the laying on of hands.**" Paul's one imperative *about* the practice is a brake.
 
-**The underlying issue: does this treat the Holy Spirit as a person or as a fluid?** Scripture's Spirit *wills* (1 Cor 12:11), *searches* (1 Cor 2:10), *intercedes* (Rom 8:26), can be *grieved* (Eph 4:30) and *lied to* (Acts 5:3). Almost everything else follows from that answer.
+**The underlying question: does this treat the Holy Spirit as a person or as a fluid?** Scripture's Spirit *wills* (1 Cor 12:11), *searches* (1 Cor 2:10), *intercedes* (Rom 8:26), can be *grieved* (Eph 4:30) and *lied to* (Acts 5:3). Almost everything else follows from the answer.
 
-### 6.7 The fair case for continuation — which this document affirms
+### 6.3 "Forerunner," "end-time hubs," "end-time army"
+
+Three pieces of TSNL's **own** vocabulary carry eschatological weight:
+
+| Term | Where it appears | Grade |
+|---|---|---|
+| **Forerunner** | The name of the paid membership tiers ($22–$500/mo) and of the annual conference | **[S]** |
+| **"end-time hubs"** | TSNL's own description of its planted churches | **[S]** |
+| **"end-time army"** | Reported description of members, via an independent secular outlet | **[S]** |
+
+**"Forerunner" is not generic.** It is Mike Bickle's / IHOPKC's signature term — Forerunner Church, Forerunner School of Ministry, "forerunner messengers." Its use for a global **paid** cohort is a real lexical marker.
+
+**But be careful how much weight that bears.** Vocabulary travels through conferences faster than doctrine does. A shared word is evidence of *influence*, not proof of a *system*. The honest statement is: TSNL uses the lexicon of an eschatological stream, and **no document was obtained showing what TSNL means by it**.
+
+**Where it does bite is structural, and that part is documented.** The concern is not the word but its pairing with the payment tiers. When belonging to an "end-time army" is a thing one *subscribes* to at graduated levels, several things follow regardless of what anyone teaches from the platform:
+
+- membership acquires a spiritual weighting that ordinary church membership should never have;
+- the leader becomes an eschatological figure rather than a pastor;
+- exit becomes costly in a way leaving a congregation should not be;
+- **correction from below becomes structurally difficult** — you cannot easily correct a man whose standing rests on an anointing you are paying to access.
+
+That is an observation about **the structure TSNL has actually built**, not an inference about doctrines it has not been shown to hold.
+
+### 6.4 What was looked for and NOT found — state this plainly
+
+Searched specifically. **No evidence was obtained, in either direction**, that Daniel Adams or TSNL teaches:
+
+- **Seven Mountain Mandate / dominionism**
+- **"Victorious eschatology," Kingdom Now, or partial preterism**
+- **Manifest Sons of God, or Joel's Army as an elite glorified company**
+- **A "billion-soul harvest," "Third Great Awakening," or "greatest move of God in history"**
+- **Kenosis Christology** ("Jesus did miracles as a man, not as God")
+- **"Little gods" or divinizing sonship teaching**
+- **Prosperity seed-faith or "sow into the anointing" giving**
+- **"Touch not the Lord's anointed" rhetoric against critics**
+
+**These are unresearched, not cleared.** The network blocks prevented reaching his teaching content. They must not be asserted, implied, or treated as probable. Where a reader wants them settled, §8 gives the questions that would settle them.
+
+### 6.5 The fair case for continuation — which this document affirms
 
 Cessationism is **not** the safe default and should not be retreated into by reflex. The scholarly case for continuation is strong and made by first-rank people: **Gordon Fee** (*God's Empowering Presence*; NICNT *1 Corinthians*), **Craig Keener** (*Miracles*, 2 vols.), **Wayne Grudem** (*The Gift of Prophecy*), **Sam Storms**, **Jack Deere**, **Michael Brown**, **D.A. Carson** (*Showing the Spirit*).
 
-**Grudem deserves particular note**, because his thesis — that NT congregational prophecy is a **fallible** gift, categorically distinct from canonical prophecy, which must be weighed (1 Cor 14:29) — is the theological permission slip for the entire modern prophetic movement. **And it is precisely what the movement abandons in practice, because a fallible gift is not an impressive one.** A prophet who says "I might be wrong; weigh this" cannot build a platform on it.
+**Grudem deserves particular note.** His thesis — that NT congregational prophecy is a **fallible** gift, categorically distinct from canonical prophecy, which must be weighed (1 Cor 14:29) — is the theological permission slip for the entire modern prophetic movement. **And it is precisely what the movement abandons in practice, because a fallible gift is not an impressive one.** A prophet who says "I might be wrong; weigh this" cannot build a platform on it.
 
-**And the sharpest critics of the excesses have very often been continuationists:** John Wimber expelled Toronto from the Vineyard (Dec 1995) over unaccountable manifestation-centeredness. Joyner, Deere, and Bickle confronted Paul Cain (2004) against their own interest. Michael Brown wrote *Playing with Holy Fire* (2018) as a book-length internal rebuke.
-
-**The lesson from the 2013 "Strange Fire" controversy:** you can be right about the abuses and still do damage by aiming at the wrong target. **Aim at doctrines and structures — never at the category "charismatic."**
+**The sharpest critics of the excesses have very often been continuationists themselves** — which is the model this document follows. The lesson is simple: **aim at doctrines and structures, never at the category "charismatic."**
 
 ---
 
@@ -549,7 +549,7 @@ Applying §4.6's weighting to the evidence actually in hand:
 4. **Prior information solicited on camera**, and visibly incorporated into subsequent "revelation."
 5. **Prophetic content is forecasting, not οἰκοδομή** — spouses, businesses, money.
 6. **Prophecy on demand, privately, terminating in a paid subscription.** Didache 11:9, 11:12; Hermas 11.12.
-7. **Latter Rain / IHOPKC eschatological vocabulary** — "Forerunner," "end-time hubs," "end-time army" — attached to a tiered payment structure.
+7. **End-time cohort vocabulary attached to a tiered payment structure** — "Forerunner," "end-time hubs," "end-time army." The structural concern is the pairing with the $22–$500/mo tiers, not the words themselves.
 8. **An impartation founding narrative** — Bonnke's hands as the causal origin of the gift "he carries today" — which is exactly what the Assemblies of God condemned in 1949.
 9. **Financial opacity.** One year of 990 data, unrateable by Charity Navigator, no ECFA, a for-profit LLC beside the nonprofit, no disclosed board.
 
@@ -561,8 +561,8 @@ Applying §4.6's weighting to the evidence actually in hand:
 
 **Two lineages pull in opposite directions:**
 
-- The **claimed** lineage runs through **Reinhard Bonnke and CfaN** — German classical Pentecostalism, mass crusade evangelism, an overwhelmingly conversion-centred message. Bonnke was not an NAR apostle and did not teach dominionism. **This is the most orthodox tributary feeding this stream.**
-- The **operative vocabulary** — Forerunner, impartation, activation, end-time hubs, apostolic title — is drawn from **the Bickle/IHOPKC and Latter Rain branch**, which is the branch this document has the gravest concerns about.
+- The **claimed** lineage runs through **Reinhard Bonnke and CfaN** — German classical Pentecostalism, mass crusade evangelism, an overwhelmingly conversion-centred message. Bonnke was not an apostolic-network figure and did not teach dominionism. **This is the most orthodox pedigree available in this world — and it is the one TSNL itself claims.**
+- The **operative vocabulary** — Forerunner, impartation, activation, end-time hubs, apostolic title — is borrowed from a different and more troubled stream. **But borrowed vocabulary is evidence of influence, not proof of a system**, and no document was obtained showing what TSNL means by any of these terms.
 
 **Which one governs the actual teaching is the open question, and it was not answerable with the access available.**
 
@@ -581,7 +581,7 @@ Ordered by diagnostic value. These are the questions to ask, in this order.
 1. **What does TSNL teach about the incarnation?** Did Jesus work miracles as God incarnate, or "as a man filled with the Spirit" whose works we replicate? *This is the highest-value question in the entire assessment.* Orthodox answer → excess. Kenotic answer → heresy.
 2. **What does the Statement of Faith say about Scripture's sufficiency and authority?** Is revelation functionally co-authoritative?
 3. **Is a fallible view of prophecy taught?** Are missed words publicly retracted? *Ask for one example.*
-4. **What does "Forerunner" mean here** — is there theological dependence on Bickle/IHOPKC, and has TSNL said anything about the 2023–25 collapse?
+4. **What does "Forerunner" mean here?** Is it a discipleship label or a claim about an end-time company with a distinct status? Ask them to define it from Scripture.
 5. **Who conferred "Apostle," over whom is authority claimed, and who can remove it?**
 6. **Is there a governing board with an independent majority that can terminate the leader?** Has it ever overruled him?
 7. **Are prophetic ministry and paid membership firewalled from each other?**
@@ -616,10 +616,12 @@ Test it. Do not despise it, and do not quench it — but **test it**, because Sc
 | 6 | AG position paper "Modern-Day Apostles" | ag.org — a Pentecostal body drawing the line |
 | 7 | Patristic quotations marked ⚠️ | ANF I (Irenaeus); NPNF ser. 1 XII (Chrysostom); Holmes, *The Apostolic Fathers* |
 
-## Appendix B — Corrections to common errors
+## Appendix B — Cautions for anyone using this document
 
-- **Francis Schaeffer was not present** at the 1975 Bright/Cunningham meeting that produced the Seven Mountains idea. The "three men met" version is a legend.
-- The Bethel resurrection episode is **Kalley Heiligenthal / "Wake Up Olive" (Dec 2019)**, not Dawn Chere Wilkerson.
-- The apparent "Bill Johnson" endorsement of *Victorious Eschatology* traces to an Amazon reviewer in Chiang Rai, Thailand — **not Bethel's Bill Johnson**.
-- **"Montanist" is not a synonym for emotional excess.** The movement was rigorist, and our sources are almost entirely hostile.
-- **Bright and Cunningham's original Seven Mountains burden was *influence*.** The *occupation and control* framing is Wallnau/Enlow's development. Do not treat every mention of cultural engagement as dominionism.
+- **Vocabulary is evidence of influence, not proof of a system.** Words like "Forerunner," "impartation," and "activation" travel through conference circuits far faster than the doctrines that produced them. A ministry can use a stream's lexicon while holding almost none of its theology. Ask what they *mean* by the word before concluding anything.
+- **Do not import a movement's errors into a ministry that has not been shown to hold them.** An earlier draft of this document mapped the wider Latter Rain / NAR / Bethel / IHOPKC history at length. It was cut, because none of it was established of TSNL. Placing a catalogue of other people's heresies beside a man's name is an argument by adjacency, and it is not a real argument.
+- **"Montanist" is not a synonym for emotional excess.** The movement was rigorist — it fasted more and permitted less — and nearly all our sources are hostile.
+- **Being supported financially is not the offense.** Didache 13 institutes support for prophets and calls them the community's high priests. The line the ancient church drew was between *a community that has tested you supporting you* and *extracting from a community by means of the anointing*.
+- **A failure of order is not a verdict of falsity.** Paul addressed the most disorderly congregation in the New Testament as saints, and thanked God they lacked no gift. Correction, not separation, is the default.
+- **Charismatic phenomena are not evidence of demonic activity.** Paul attributed Corinth's chaos to immaturity and status-seeking. He reserved Satan-language for another Jesus, another spirit, another gospel. Preserve that distinction.
+- **Where this document and a primary source disagree, believe the primary source.** Most of what is written online about this ministry — in both directions — is advocacy.
