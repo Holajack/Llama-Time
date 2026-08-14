@@ -218,6 +218,17 @@ Roman Corinth was refounded as a colony in 44 BC — a status-obsessed, patronag
 
 That is why **chapter 13 sits structurally between 12 and 14**. Paul's own remedy for charismatic dysfunction is a chapter on character.
 
+### 4.1a The axis of the whole argument
+
+Paul's argument runs along a single axis, and the two poles are named in the verses that bracket it.
+
+- **12:2 — the pagan pole.** The worshipper is *led and carried off* (ἤγεσθε **ἀπαγόμενοι**) toward that which **cannot speak** (τὰ **ἄφωνα**). Passivity before meaningless power.
+- **14:32 — the Christian pole.** The prophet's spirit **is subject to** (ὑποτάσσεται) the prophet, in an assembly where — Paul has just said at 14:10 — **nothing is without meaning** (οὐδὲν **ἄφωνον**).
+
+The same word, ἄφωνος, marks both ends. Everything in between is Paul moving the Corinthians from the first pole to the second: grace (χάρισμα) replacing status, benefit (συμφέρον) replacing possession, building-up (οἰκοδομή) replacing display, mind (νοῦς) accompanying spirit, weighing (διάκρισις) accompanying utterance, order (τάξις) accompanying freedom.
+
+**He does all of this without once forbidding a gift — and he closes by forbidding anyone else to forbid one (14:39).**
+
 ### 4.2 The load-bearing terms
 
 **12:7 — πρὸς τὸ συμφέρον.** Each manifestation of the Spirit is given "for the common benefit." Gifts are *functional*, distributed for the body's good — not accumulated for standing.
@@ -251,8 +262,15 @@ That is why **chapter 13 sits structurally between 12 and 14**. Paul's own remed
 - **Deut 18:20–22** — the word that fails was spoken presumptuously.
 - **Deut 13:1–5** — **even if the sign comes to pass**, a prophet who draws you elsewhere is false. Accuracy is not validation.
 - **Acts 16:16–18** — the slave girl with a `πνεῦμα πύθωνα` says something entirely **true** about Paul ("These men are servants of the Most High God"). Paul is thoroughly annoyed and casts it out. **True content, wrong source.**
-- **Matt 7:15–23** — wolves are identified by καρποί, fruit.
-- **2 Cor 11:13–15** — Satan μετασχηματίζεται εἰς ἄγγελον φωτός.
+- **Matt 7:15–23** — wolves are identified by καρποί, fruit. Note 7:22–23: prophecy, exorcism, and δυνάμεις πολλάς are all conceded, and the verdict is still οὐδέποτε ἔγνων ὑμᾶς. **Charismatic power is compatible with condemnation.**
+- **2 Cor 11:13–15** — Satan **μετασχηματίζεται** εἰς ἄγγελον φωτός. μετασχηματίζω means a change of *presented form* without a change of substance — a disguise. Note that **the disguise is upward**: not darkness, but a luminous heavenly messenger; his servants present as διάκονοι **δικαιοσύνης**. Paul calls this οὐ θαῦμα — *no wonder*, i.e. expected. **Any diagnostic that screens only for the obviously sordid will miss it.**
+- **2 Cor 11:4** — the triad by which a false ministry is detected: **ἄλλον Ἰησοῦν** / **πνεῦμα ἕτερον** / **εὐαγγέλιον ἕτερον**. Paul assumes a real church can receive "a different spirit," and that it is detected by *its attached christology and gospel* — not by its phenomena.
+- **Gal 1:8–9** — the ἀνάθεμα is **doubled**, and the hypothetical explicitly includes **Paul himself** and **an angel from heaven**. Neither apostolic identity nor angelic origin confers immunity. This is the direct answer to "an angel told me" or "the Lord Himself showed me."
+- **Acts 17:11** — the Bereans are called **εὐγενέστεροι**, more noble — and Luke praises them *for auditing an apostle*. **ἀνακρίνω** is a judicial verb (preliminary hearing, cross-examination), and Luke pairs it with **μετὰ πάσης προθυμίας**, eager reception. *For Luke these are one posture, not two in tension.* Any culture that codes Berean behaviour as a "religious spirit" has inverted Luke's own verdict on it.
+
+> **The cumulative shape of the NT's testing texts:** σημεῖα and δυνάμεις are treated as **theologically neutral evidence**. Scripture never argues from a wonder to a verdict. Its actual criteria are always some combination of christology (1 Cor 12:3; 1 John 4:2), gospel content (Gal 1:8), scriptural conformity (1 Cor 14:37; Acts 17:11), direction of worship (Deut 13:2; 1 Cor 14:25), and character (Matt 7:16–20; 1 Cor 13:4–7).
+
+**And the sharpest historical datum available: at Corinth, the counterfeit outperformed the apostle in every category the Corinthians used to evaluate.** The "super-apostles" had better rhetoric, better presence, and superior claimed visions (2 Cor 11:5–6; 12:1 ὀπτασίαι καὶ ἀποκαλύψεις), while Paul's presence was weak and his speech ἐξουθενημένος (10:10). His counter-credential was a catalogue of beatings, shipwrecks, and ἀσθένεια. **Any diagnostic that relies on impressiveness will therefore select for the counterfeit.**
 
 ### 4.4 The diagnostic grid, from the Greek alone
 
@@ -268,6 +286,36 @@ That is why **chapter 13 sits structurally between 12 and 14**. Paul's own remed
 | 8 | Outsider must not conclude "these are mad" | 14:23 | Partial |
 
 **Five of Paul's own regulations are not met by the practice on this recording.**
+
+### 4.5 The three questions that carry the most weight
+
+If the grid must be compressed, these three do most of the work — each directly observable, each with an unambiguous Greek anchor:
+
+1. **Can it be stopped?** (14:32, ὑποτάσσεται.) Not "is it stopped," but *can* it be — is the person in possession of himself, and would he yield if asked? This is where the Christian assembly is formally distinguished from the pagan template of 12:2.
+2. **Is it weighed?** (14:29 διακρινέτωσαν; 1 Thess 5:21 δοκιμάζετε; 1 John 4:1 δοκιμάζετε.) A present-tense plural imperative, given three times by two apostles. Never the speaker's own job.
+3. **Would an outsider understand — or conclude you are insane?** (14:23 μαίνεσθε vs. 14:25 ὄντως ὁ θεὸς ἐν ὑμῖν.) Paul supplies both possible verdicts and says which he wants. Note the desired one includes ἐλέγχεται: the outsider may leave **convicted and offended**. What he must not leave is **bewildered**.
+
+These correspond to Paul's anthropology (the Spirit does not override the agent), his ecclesiology (the church is a discerning body, not an audience), and his missiology (the assembly is a public act before a watching world).
+
+> **A ministry can fail all three while being entirely sincere, entirely evangelical in its doctrinal statement, and entirely successful in its growth. That is precisely why Paul wrote the chapter — and precisely why signs, sincerity, and success are not among his criteria.**
+
+### 4.6 How this grid must NOT be used
+
+Four cautions, and they are not decorative. A study that ignores them misuses the text it claims to serve.
+
+**1. Corinth was a true church.** Paul addresses the most disorderly congregation in the New Testament as **ἡγιασμένοις ἐν Χριστῷ Ἰησοῦ** (1:2) and thanks God they lack no χάρισμα (1:7). Failure on the *order* criteria establishes **disorder requiring correction**, not **falsity requiring separation**. A study that runs this grid and concludes "therefore not a church" has drawn a conclusion Paul declined to draw on worse evidence.
+
+**2. The criteria are not of equal gravity.** They must be tiered, not totalled:
+
+| Tier | Criteria | Consequence of failure |
+|---|---|---|
+| **Disqualifying** | Christology (12:3); direction of worship despite signs (Deut 13); gospel content (Gal 1:8) | Settles the matter regardless of everything else |
+| **Gravely serious** | Spirit's sovereignty (12:11); gifts without love (13:1–3); weighing (14:29); self-control (14:32); dominical authority of the regulations (14:37); intimidation of critics (Deut 18:22); commerce in the Spirit (Acts 8:18–24) | Indicates a system that **cannot self-correct** |
+| **Correctable disorder** | Intelligibility, participation, numerical limits, interpretation, yielding the floor, order (14:14–40) | Paul's response was a letter, not a denunciation |
+
+**3. Absence is not evidence.** Nothing here licenses the inference that a quiet meeting is spiritually alive, or that a church without manifestation is thereby faithful. Paul commands **ζηλοῦτε** (14:1) and **μὴ κωλύετε** (14:39) with the same authority as **σιγάτω** (14:28).
+
+**4. Attribution restraint.** This grid identifies *failures against apostolic instruction*. It does **not** license the inference that a given phenomenon is demonic. Faced with charismatic chaos at Corinth, Paul attributed it to **immaturity** (14:20, μὴ παιδία γίνεσθε ταῖς φρεσίν) and status-seeking — **not to demons**. He reserved the language of Satan (2 Cor 11:14–15) for teachers who brought another Jesus, another spirit, another gospel. **That distinction must be preserved rigorously, and this document preserves it.**
 
 ---
 
@@ -476,6 +524,20 @@ Cessationism is **not** the safe default and should not be retreated into by ref
 ### 7.2 What it is
 
 **On the evidence of the transcript, this is false prophecy judged by conduct** — the precise category the Didache and Hermas built their tests for. Matthew 7's "wolves in sheep's clothing" are diagnosed by **fruit and conduct**, not by a defective creed. That distinction is the whole point.
+
+### 7.2a Scored against Paul's three tiers
+
+Applying §4.6's weighting to the evidence actually in hand:
+
+| Tier | Verdict |
+|---|---|
+| **Disqualifying** (christology, gospel content, direction of worship) | **NOT ESTABLISHED.** No evidence was obtained either way on christology or the gospel he preaches. The prophetic word does direct attention toward "our apostle" rather than toward worship of God (contrast 14:25), which touches the third criterion — but a single clip is not a sufficient basis for a disqualifying finding. |
+| **Gravely serious** (Spirit's sovereignty, weighing, self-control, dominical authority of the regulations, commerce in the Spirit) | **MULTIPLE FAILURES DOCUMENTED.** Prophecy produced on demand against 12:11; no weighing mechanism against 14:29; the prophetic act terminating in a paid subscription, against Acts 8:18–24 and Didache 11:12. |
+| **Correctable disorder** | Largely not at issue — this is not a tumultuous-meeting ministry. |
+
+> **This is the honest shape of the verdict, and the tiering matters.** The evidence establishes failures in the tier that indicates *a system which cannot self-correct* — but it does **not** establish the tier that would settle the question of heresy. Those are different findings and must not be merged.
+>
+> It also means the responsible conclusion is **correction, not excommunication**. Paul had worse evidence about Corinth than we have here, and still wrote to them as saints.
 
 ### 7.3 The findings, by weight
 
